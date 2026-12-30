@@ -1,0 +1,1 @@
+var a=[["Home","/"],["Stay","/stays"],["Experiences","/experiences"],["Packages","/packages"],["Gallery","/gallery"],["About","/about"],["Contact","/contact"]],o=[["Privacy Policy","/privacy-policy"],["Terms and Conditions","/terms-and-conditions"],["Cancellation Policy","/cancellation-policy"]];export{a,o as b};
